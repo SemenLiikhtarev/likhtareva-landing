@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Татьяна Лихтарева — психолог, кризисный психолог, арт-терапевт. Помогаю пережить кризис, тревогу, утрату, выгорание и найти внутреннюю опору. Онлайн-консультации 60 минут.">
+  <meta name="theme-color" content="#FBF2E7">
+  <meta property="og:title" content="Татьяна Лихтарева — психолог, кризисный психолог, арт-терапевт">
+  <meta property="og:description" content="Бережная психологическая помощь в кризисных и жизненных ситуациях. Онлайн-консультации 60 минут. Запись на сайте.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-art.jpg">
+  <title>Татьяна Лихтарева — психолог, кризисный психолог, арт-терапевт</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FBF2E7'/%3E%3Ccircle cx='32' cy='24' r='11' fill='%235E3350'/%3E%3Cpath d='M12 54c3-13 11-20 20-20s17 7 20 20' fill='%238A8652'/%3E%3Ccircle cx='46' cy='16' r='5' fill='%23B47EB4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Навигация -->
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Татьяна Лихтарева — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Татьяна Лихтарева</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="nav-menu" aria-label="Основная навигация">
+        <a class="nav-link" href="#about">Обо мне</a>
+        <a class="nav-link" href="#pains">С чем приходят</a>
+        <a class="nav-link" href="#topics">Направления</a>
+        <a class="nav-link" href="#format">Как проходит</a>
+        <a class="nav-link" href="#reviews">Отзывы</a>
+        <a class="nav-link nav-link--cta" href="#booking">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Блок 1. Знакомство: шапка по макету «шапка лендинга» -->
+    <section class="hero" aria-label="Татьяна Лихтарева — психолог, кризисный психолог, арт-терапевт">
+      <div class="hero-corner" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-art reveal">
+          <picture>
+            <source srcset="assets/hero-art.webp" type="image/webp">
+            <img class="hero-art-img" src="assets/hero-art.jpg" alt="Татьяна Лихтарева — психолог, кризисный психолог, арт-терапевт" width="882" height="1024" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+
+        <div class="hero-copy reveal">
+          <h1 class="hero-name">
+            <span>Татьяна</span>
+            <span>Лихтарева</span>
+          </h1>
+
+          <div class="hero-divider" aria-hidden="true">
+            <span class="hero-divider-line"></span>
+            <svg class="hero-lotus" viewBox="0 0 84 44" fill="none">
+              <path d="M42 40C36 32 35 22 42 6C49 22 48 32 42 40Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M41 40C29 39 20 32 16 18C28 21 37 28 41 40Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M43 40C55 39 64 32 68 18C56 21 47 28 43 40Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+            <span class="hero-divider-line"></span>
+          </div>
+
+          <p class="hero-roles">
+            <span>Психолог <span class="hero-dot" aria-hidden="true">•</span> Кризисный психолог</span>
+            <span>Арт-терапевт</span>
+          </p>
+
+          <p class="hero-tagline">
+            <span class="hero-tagline-line">Ваша точка опоры</span>
+            <span class="hero-tagline-line hero-tagline-line--2">уже внутри
+              <svg class="hero-swoosh" viewBox="0 0 320 24" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M3 15C64 6 168 3 316 13" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">Записаться на консультацию</a>
+            <a class="btn btn-outline" href="#pains">С чем я работаю</a>
+          </div>
+
+          <p class="hero-assoc">
+            <svg class="hero-assoc-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l2.2 6.1L20.5 9l-5 4.3 1.7 6.5L12 16.2 6.8 19.8l1.7-6.5L3.5 9l6.3.1L12 3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            <span>Член Международной Ассоциации психологов и психотерапевтов</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 1 (продолжение). Обо мне -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-photo-frame">
+            <picture>
+              <source srcset="assets/photo_hero.webp" type="image/webp">
+              <img class="about-photo" src="assets/photo_hero.jpg" alt="Татьяна Лихтарева в своём кабинете" width="1100" height="1637" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="about-flower" aria-hidden="true">
+            <picture>
+              <source srcset="assets/hydrangea.webp" type="image/webp">
+              <img src="assets/hydrangea.jpg" alt="" width="690" height="444" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">Обо мне</p>
+          <h2 class="section-title" id="about-title">Бережно и без готовых советов</h2>
+          <p class="about-lead">Помогаю пережить кризисные и жизненные ситуации: утрату, развод, выгорание, тревогу, потерю смыслов, сложности в отношениях и с собой.</p>
+          <p class="about-text">Работаю бережно и без готовых советов. Создаю безопасное пространство, где можно встретиться с собой настоящим и найти внутреннюю устойчивость — ту, которую никто не сможет отнять.</p>
+
+          <div class="methods">
+            <p class="methods-label">Мои методы</p>
+            <ul class="method-tags" aria-label="Методы работы">
+              <li class="tag">Арт-терапия</li>
+              <li class="tag">Кризисная психология</li>
+              <li class="tag">ДПДГ / EMDR</li>
+              <li class="tag">Психосоматика и РПП</li>
+              <li class="tag">Метафорические карты (МАК)</li>
+            </ul>
+          </div>
+
+          <blockquote class="about-quote">
+            <p>«Ваша точка опоры уже внутри — осталось её нащупать»</p>
+          </blockquote>
+
+          <div class="about-actions">
+            <a class="btn btn-primary" href="#booking">Записаться на консультацию</a>
+            <a class="btn btn-link" href="#format">
+              <span>Как проходит работа</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 2. Боли клиентов -->
+    <section class="section section-pains" id="pains" aria-labelledby="pains-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow">С чем приходят</p>
+          <h2 class="section-title" id="pains-title">Знакомо?</h2>
+          <p class="section-lead">Иногда достаточно увидеть своё состояние со стороны, чтобы сделать первый шаг к переменам.</p>
+        </div>
+
+        <div class="pains-grid reveal">
+          <article class="pain-card">
+            <span class="pain-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.4-7-10.2A4.8 4.8 0 0 1 12 7a4.8 4.8 0 0 1 7 2.8C19 15.6 12 20 12 20Z" stroke="currentColor" stroke-width="1.4"/></svg>
+            </span>
+            <p>«Внешне держусь, а внутри — пустота и усталость».</p>
+          </article>
+          <article class="pain-card">
+            <span class="pain-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 12c2-4 6-6 8-6s6 2 8 6c-2 4-6 6-8 6s-6-2-8-6Z" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.4"/></svg>
+            </span>
+            <p>«Прошлое не отпускает: обиды, потери, старые раны».</p>
+          </article>
+          <article class="pain-card">
+            <span class="pain-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            </span>
+            <p>«Тревога, панические атаки, тело постоянно на взводе».</p>
+          </article>
+          <article class="pain-card">
+            <span class="pain-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 7.5a3 3 0 1 0 2 5.2M17 7.5a3 3 0 1 1-2 5.2M9 13l3 3 3-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </span>
+            <p>«Отношения приносят боль: созависимость, токсичность, расставание».</p>
+          </article>
+          <article class="pain-card">
+            <span class="pain-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3v3m0 12v3M4.2 7.2l2.1 2.1m11.4 5.4 2.1 2.1M3 12h3m12 0h3M6.3 17.7l2.1-2.1m7.2-7.2 2.1-2.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.4"/></svg>
+            </span>
+            <p>«Не понимаю, кто я и чего хочу на самом деле».</p>
+          </article>
+          <article class="pain-card">
+            <span class="pain-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 7h11M7 12h7M7 17h5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M4 7h.01M4 12h.01M4 17h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <p>«Выгорел(а), нет сил, всё делаю через “надо”».</p>
+          </article>
+          <article class="pain-card">
+            <span class="pain-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M8 8h8v8H8z" stroke="currentColor" stroke-width="1.4"/><path d="M9 12h6M12 9v6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </span>
+            <p>«Постоянно сомневаюсь в себе: синдром самозванца, прокрастинация, перфекционизм».</p>
+          </article>
+          <article class="pain-card">
+            <span class="pain-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21c-4.4 0-7-3-7-7 0-5 4-8.5 7-11 3 2.5 7 6 7 11 0 4-2.6 7-7 7Z" stroke="currentColor" stroke-width="1.4"/></svg>
+            </span>
+            <p>«Еда стала способом справляться — и это пугает».</p>
+          </article>
+        </div>
+
+        <div class="for-whom reveal">
+          <div class="for-whom-inner">
+            <div class="for-whom-media">
+              <picture>
+                <source srcset="assets/hydrangea.webp" type="image/webp">
+                <img src="assets/hydrangea.jpg" alt="Нежные соцветия гортензии — символ бережной внутренней работы" width="690" height="444" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="for-whom-content">
+              <p class="for-whom-title">Для кого</p>
+              <ul class="for-whom-list">
+                <li>
+                  <span class="leaf" aria-hidden="true"></span>
+                  <span>Для тех, кто оказался в эпицентре шторма и хочет пересобрать себя.</span>
+                </li>
+                <li>
+                  <span class="leaf" aria-hidden="true"></span>
+                  <span>Для тех, чей прошлый опыт мешает идти вперёд.</span>
+                </li>
+                <li>
+                  <span class="leaf" aria-hidden="true"></span>
+                  <span>Для тех, кто внешне держится молодцом, но внутри чувствует пустоту и усталость.</span>
+                </li>
+                <li>
+                  <span class="leaf" aria-hidden="true"></span>
+                  <span>Для тех, кто готов менять качество жизни и брать управление ею в свои руки.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 3. Направления работы -->
+    <section class="section section-topics" id="topics" aria-labelledby="topics-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Направления работы</p>
+          <h2 class="section-title" id="topics-title">С чем я могу помочь</h2>
+          <p class="section-lead">Мы подбираем темп и формат работы под ваш запрос — бережно, конфиденциально и с опорой на проверенные методы.</p>
+        </div>
+
+        <div class="topics-grid reveal">
+          <article class="topic-card">
+            <div class="topic-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.5-7.5-10.5a4.5 4.5 0 0 1 7.5-3 4.5 4.5 0 0 1 7.5 3C19.5 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.4"/><path d="M12 8v4l2.5 1.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="topic-title">Кризисные ситуации и утраты</h3>
+            <p class="topic-text">Утрата близкого, развод, внезапные перемены, переезд, увольнение, потеря смыслов.</p>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 4c3 3 5 5.7 5 8.5a5 5 0 1 1-10 0C7 9.7 9 7 12 4Z" stroke="currentColor" stroke-width="1.4"/><path d="M9 14c.5 1.8 1.8 3 3 3s2.5-1.2 3-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="topic-title">Тревога и тело</h3>
+            <p class="topic-text">Панические атаки, психосоматика, хроническая усталость, восстановление контакта с телом и границами.</p>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M8.5 10a3 3 0 1 1 2.2-5M15.5 10a3 3 0 1 0-2.2-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M7 19c0-2.8 2.2-5 5-5s5 2.2 5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="topic-title">Отношения</h3>
+            <p class="topic-text">Отношения с собой и близкими, созависимость, сложности в паре, болезненная привязанность, выход из токсичных отношений, проживание расставания, сепарация, освобождение от обид.</p>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 14 8l5 .5-3.8 3.3 1.1 5.2L12 14.2 7.7 17l1.1-5.2L5 8.5 10 8l2-5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="topic-title">Самооценка и самоопределение</h3>
+            <p class="topic-text">Познание себя, синдром самозванца, прокрастинация, перфекционизм, кризисы возраста и смыслов («Кто я?», «Чего я хочу на самом деле?»), смена профессии.</p>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 17c3 0 4-2 5-5s2-5 5-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M7 7c3 0 4 2 5 5s2 5 5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="topic-title">Пищевое поведение</h3>
+            <p class="topic-text">Расстройство пищевого поведения, когда еда становится способом справляться с эмоциями и напряжением.</p>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.4"/></svg>
+            </div>
+            <h3 class="topic-title">Выгорание и контроль</h3>
+            <p class="topic-text">Выгорание, потеря сил, ослабление контроля — возвращение энергии и ощущения «я могу».</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 4. Формат консультаций -->
+    <section class="section section-format" id="format" aria-labelledby="format-title">
+      <div class="container">
+        <div class="format-layout">
+          <div class="format-intro reveal">
+            <p class="eyebrow">Формат консультаций</p>
+            <h2 class="section-title" id="format-title">Как проходит наша работа</h2>
+            <p class="section-lead">Онлайн-встречи, где вам не нужно «держать лицо». Можно говорить, молчать, рисовать — и идти в своём темпе.</p>
+
+            <div class="format-pill-row">
+              <span class="format-pill">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 10l4.5-2.5v9L15 14v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v2Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                Онлайн
+              </span>
+              <span class="format-pill">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.4"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+                60 минут
+              </span>
+            </div>
+
+            <div class="format-modes">
+              <div class="mode-card">
+                <p class="mode-name">Краткосрочный кризисный</p>
+                <p class="mode-desc">От 3–5 встреч — чтобы стабилизировать состояние и вернуть опору.</p>
+              </div>
+              <div class="mode-card">
+                <p class="mode-name">Долгосрочная глубинная терапия</p>
+                <p class="mode-desc">Для устойчивых изменений, когда хочется идти в причину, а не только «гасить пожар».</p>
+              </div>
+            </div>
+
+            <div class="format-notes">
+              <p class="format-note">
+                <span class="format-note-icon" aria-hidden="true">✦</span>
+                <span>Когда не хватает слов — говорим на языке образов.</span>
+              </p>
+              <p class="format-note">
+                <span class="format-note-icon" aria-hidden="true">✦</span>
+                <span>Когда прошлое держит — ДПДГ возвращает нервной системе свободу.</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="format-steps reveal">
+            <ol class="steps">
+              <li class="step">
+                <div class="step-num">01</div>
+                <div class="step-body">
+                  <h3 class="step-title">Безопасность</h3>
+                  <p class="step-text">Создаём надёжный терапевтический альянс. Вы определяете темп, я гарантирую полную конфиденциальность.</p>
+                </div>
+              </li>
+              <li class="step">
+                <div class="step-num">02</div>
+                <div class="step-body">
+                  <h3 class="step-title">Диагностика запроса</h3>
+                  <p class="step-text">Находим корень проблемы, с которого эффективнее начать движение.</p>
+                </div>
+              </li>
+              <li class="step">
+                <div class="step-num">03</div>
+                <div class="step-body">
+                  <h3 class="step-title">Интеграция</h3>
+                  <p class="step-text">Новые смыслы и ощущение устойчивости переносятся в реальную жизнь — вы учитесь применять навыки самостоятельно.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 5. Цена -->
+    <section class="section section-price" id="price" aria-labelledby="price-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow">Стоимость</p>
+          <h2 class="section-title" id="price-title">Цена консультации</h2>
+          <p class="section-lead">Прозрачный формат: вы заранее знаете длительность встречи и стоимость.</p>
+        </div>
+
+        <div class="price-grid reveal">
+          <article class="price-card">
+            <p class="price-count">1 консультация</p>
+            <p class="price-value">4 500 <span class="price-currency">₽</span></p>
+            <p class="price-desc">Разовая встреча, чтобы познакомиться, разобраться с запросом и почувствовать, подхожу ли я вам.</p>
+            <a class="btn btn-secondary btn-block" href="#booking" data-plan="1 консультация — 4 500 ₽">Выбрать</a>
+          </article>
+
+          <article class="price-card price-card--featured">
+            <div class="price-badge">Удобный старт</div>
+            <p class="price-count">3 консультации</p>
+            <p class="price-value">12 900 <span class="price-currency">₽</span></p>
+            <p class="price-desc">Подходит для краткосрочной работы: стабилизировать состояние и наметить устойчивые опоры.</p>
+            <p class="price-meta">4 300 ₽ за встречу</p>
+            <a class="btn btn-primary btn-block" href="#booking" data-plan="3 консультации — 12 900 ₽">Выбрать</a>
+          </article>
+
+          <article class="price-card">
+            <p class="price-count">5 консультаций</p>
+            <p class="price-value">20 500 <span class="price-currency">₽</span></p>
+            <p class="price-desc">Для глубокой работы с запросом и закрепления изменений в реальной жизни.</p>
+            <p class="price-meta">4 100 ₽ за встречу</p>
+            <a class="btn btn-secondary btn-block" href="#booking" data-plan="5 консультаций — 20 500 ₽">Выбрать</a>
+          </article>
+        </div>
+
+        <p class="price-note reveal">Онлайн-консультация, 60 минут. Оплата — по договорённости, после подтверждения времени.</p>
+      </div>
+    </section>
+
+    <!-- Блок 6. Отзывы -->
+    <section class="section section-reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Отзывы</p>
+          <h2 class="section-title" id="reviews-title">Что говорят клиенты</h2>
+          <p class="section-lead">Каждая история — личная. Здесь — слова людей, которые решились на изменения.</p>
+        </div>
+
+        <div class="reviews-grid reveal">
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-avatar" aria-hidden="true">А</div>
+              <div class="review-meta">
+                <p class="review-name">Анонимно</p>
+                <p class="review-context">индивидуальная терапия</p>
+              </div>
+            </div>
+            <div class="review-body">
+              <p>«Спасибо тебе огромное за то, что помогла мне завершить затянувшийся на много лет, хронический процесс горевания после смерти папы. Этот удивительный сон стал для меня итоговой чертой, знаком долгожданного освобождения от давящего и ограничивающего прошлого».</p>
+              <p class="review-more" id="review-more-1">«И как-то очень скоро после этого, словно сами собой произошли перемены: вышла на новую работу в коллектив единомышленников, да ещё и с идеальным для себя графиком. “А что, так можно было?!” Мы и лепили, и рисовали, и танцевали, и трансовали — даже несмотря на онлайн-формат)) Огромное спасибо тебе за открытость, заинтересованность, поддержку, терпение и такое разнообразие! За эти чувства безопасности и искренности, которые помогают раскрываться и трансформироваться!!!»</p>
+              <button class="review-toggle" type="button" data-target="review-more-1" aria-expanded="false">Читать полностью</button>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-avatar" aria-hidden="true">А</div>
+              <div class="review-meta">
+                <p class="review-name">Анонимно</p>
+                <p class="review-context">индивидуальная терапия</p>
+              </div>
+            </div>
+            <div class="review-body">
+              <p>«Хочу поблагодарить Вас за работу. За пройденный путь, который был не лёгкий, но это того стоило. Я очень рада результатам и не хочу сворачивать с этого пути».</p>
+              <p class="review-more" id="review-more-2">«Главное для себя я поняла про свой темп — и это главное. Научилась больше прислушиваться к себе, понимать свои истинные желания и не подавлять их от страха или прошлого опыта. Теперь мне интересно брать и делать, пробовать, а ещё ГЛАВНОЕ — делать это не идеально. С вами было работать комфортно, безопасно, интересно, спасибо за проявленную чуткость и понимание, это дорогого стоит. Ещё в группе про проявленность я начала записывать кружочки, участвовать в эфире группы — прямо с кайфом, делиться тем, как есть, а не сидеть и молчать». </p>
+              <button class="review-toggle" type="button" data-target="review-more-2" aria-expanded="false">Читать полностью</button>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-avatar" aria-hidden="true">А</div>
+              <div class="review-meta">
+                <p class="review-name">Анонимно</p>
+                <p class="review-context">арт-терапия</p>
+              </div>
+            </div>
+            <div class="review-body">
+              <p>«Хочу выразить огромную благодарность Татьяне за профессионализм, чуткость и поддержку. Я обратилась в непростой для себя период, когда мои эмоции и чувства были в минусе, а прокрастинация достигла самого дна».</p>
+              <p class="review-more" id="review-more-3">«Я никогда не думала, что именно арт-терапия поможет мне открыть доступ к собственным чувствам, и что через рисунок, лепку или коллаж можно так глубоко проработать внутренние переживания. Татьяна создала невероятно безопасную и доверительную атмосферу, где не страшно было быть уязвимым. Благодаря её поддержке я смогла понять природу своих эмоций, найти новые ресурсы и взглянуть на ситуацию под другим углом. Это был интересный опыт самопознания. Я чувствую, что нашла путь к гармонии с собой. Огромное спасибо, Татьяна, за ваше терпение и индивидуальный подход! С уверенностью буду рекомендовать вас своим знакомым». </p>
+              <button class="review-toggle" type="button" data-target="review-more-3" aria-expanded="false">Читать полностью</button>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-avatar" aria-hidden="true">А</div>
+              <div class="review-meta">
+                <p class="review-name">Анонимно</p>
+                <p class="review-context">индивидуальная терапия</p>
+              </div>
+            </div>
+            <div class="review-body">
+              <p>«Татьяна, здравствуйте! Спасибо Вам за поддержку, работу, полное принятие и включённость, своевременные точные вопросы и мои осознания!»</p>
+              <p class="review-more" id="review-more-4">«Чуткость, бережность и внимание выделяются в работе, вместе получается решить все наболевшие внутренние вопросы, посмотреть под другим углом и научиться поступать иначе — это очень ценный результат, что повышает качество жизни! Очень благодарна Вам за профессиональную помощь!»</p>
+              <button class="review-toggle" type="button" data-target="review-more-4" aria-expanded="false">Читать полностью</button>
+            </div>
+          </article>
+        </div>
+
+        <p class="reviews-disclaimer reveal">Отзывы публикуются с согласия клиентов. Имена изменены в целях конфиденциальности.</p>
+      </div>
+    </section>
+    <!-- Блок 7. Запись -->
+    <section class="section section-booking" id="booking" aria-labelledby="booking-title">
+      <div class="container">
+        <div class="booking-layout">
+          <div class="booking-intro reveal">
+            <p class="eyebrow">Запись на консультацию</p>
+            <h2 class="section-title" id="booking-title">Сделайте первый шаг к своей опоре</h2>
+            <p class="section-lead">Напишите мне — мы выберем удобное время и формат работы. Я отвечу лично, чтобы подтвердить запись.</p>
+
+            <div class="booking-points">
+              <div class="booking-point">
+                <span class="booking-point-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 20 7v5c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7l8-4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                </span>
+                <div>
+                  <p class="booking-point-title">Конфиденциально</p>
+                  <p class="booking-point-text">Всё, чем вы делитесь, остаётся между нами.</p>
+                </div>
+              </div>
+              <div class="booking-point">
+                <span class="booking-point-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                </span>
+                <div>
+                  <p class="booking-point-title">Лично отвечу</p>
+                  <p class="booking-point-text">Свяжусь с вами, уточню запрос и подтвержу время.</p>
+                </div>
+              </div>
+              <div class="booking-point">
+                <span class="booking-point-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.4"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div>
+                  <p class="booking-point-title">Без обязательств</p>
+                  <p class="booking-point-text">Заявка не обязывает к оплате — сначала мы договариваемся.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="booking-alt">
+              <p class="booking-alt-label">Или напишите напрямую</p>
+              <div class="booking-alt-row">
+                <a class="btn btn-telegram" id="telegram-direct" href="https://t.me/ltanya69" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21.8 4.6 18.9 19c-.2 1-.8 1.2-1.7.8l-4.7-3.5-2.3 2.2c-.2.2-.5.5-1 .5l.4-5 9.2-8.3c.4-.4-.1-.6-.6-.2l-11.4 7.2-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6l19.1-7.4c.9-.3 1.7.2 1.4 1.6Z"/></svg>
+                  <span>Написать в Telegram</span>
+                </a>
+                <div class="qr-card">
+                  <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&amp;data=https%3A%2F%2Ft.me%2Fltanya69&amp;color=4a3f4a&amp;bgcolor=faf7f4&amp;margin=8" alt="QR-код для перехода в Telegram @ltanya69" class="qr-img" width="160" height="160" loading="lazy">
+                  <span class="qr-caption">@ltanya69</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form-wrap reveal">
+            <form class="booking-form" id="booking-form" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="name">Имя <span class="req">*</span></label>
+                <input class="form-input" type="text" id="name" name="name" autocomplete="name" required placeholder="Как к вам обращаться" aria-describedby="err-name">
+                <p class="form-error" id="err-name" role="status" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact">Контакт для связи <span class="req">*</span></label>
+                <input class="form-input" type="text" id="contact" name="contact" autocomplete="tel" required placeholder="Telegram, телефон или e-mail" aria-describedby="err-contact">
+                <p class="form-error" id="err-contact" role="status" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="message">Запрос или комментарий <span class="opt">(необязательно)</span></label>
+                <textarea class="form-input form-textarea" id="message" name="message" rows="4" placeholder="Коротко опишите, с чем хотели бы обратиться"></textarea>
+              </div>
+
+              <div class="form-field">
+                <span class="form-label" id="date-label">Выберите дату <span class="req">*</span></span>
+                <div class="picker">
+                  <div class="calendar" id="calendar" aria-labelledby="date-label">
+                    <div class="cal-header">
+                      <button type="button" class="cal-nav" id="cal-prev" aria-label="Предыдущий месяц">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M15 19l-7-7 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                      </button>
+                      <p class="cal-month" id="cal-month" aria-live="polite"></p>
+                      <button type="button" class="cal-nav" id="cal-next" aria-label="Следующий месяц">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                      </button>
+                    </div>
+                    <div class="cal-weekdays" aria-hidden="true">
+                      <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+                    </div>
+                    <div class="cal-grid" id="cal-grid" role="radiogroup" aria-label="Доступные даты"></div>
+                  </div>
+                  <input type="hidden" id="selected-date" name="date" required>
+                  <p class="form-error" id="err-date" role="status" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <span class="form-label" id="time-label">Выберите время <span class="req">*</span></span>
+                <p class="slots-hint" id="slots-hint">Сначала выберите дату</p>
+                <div class="slots" id="slots" role="radiogroup" aria-labelledby="time-label" aria-describedby="slots-hint"></div>
+                <input type="hidden" id="selected-time" name="time" required>
+                <p class="form-error" id="err-time" role="status" aria-live="polite"></p>
+              </div>
+
+              <!-- Honeypot -->
+              <div class="hp-field" aria-hidden="true" tabindex="-1">
+                <label for="website">Сайт</label>
+                <input type="text" id="website" name="website" autocomplete="off" tabindex="-1">
+              </div>
+
+              <div class="form-field form-field--consent">
+                <label class="consent">
+                  <input class="consent-input" type="checkbox" id="consent" name="consent" required aria-describedby="err-consent">
+                  <span class="consent-box" aria-hidden="true"></span>
+                  <span class="consent-text">Я даю согласие на обработку персональных данных для связи и записи на консультацию <span class="req">*</span></span>
+                </label>
+                <p class="form-error" id="err-consent" role="status" aria-live="polite"></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-submit" id="submit-btn">
+                <span class="btn-submit-text">Записаться</span>
+              </button>
+
+              <p class="form-note">Нажимая «Записаться», вы отправляете заявку. Я свяжусь с вами в Telegram или по указанному контакту для подтверждения времени.</p>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="form-success" id="form-success" aria-hidden="true">
+              <div class="form-success-inner">
+                <div class="success-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="m8 12 3 3 5-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <h3 class="success-title">Спасибо! Заявка отправлена</h3>
+                <p class="success-text">Татьяна свяжется с вами для подтверждения времени консультации.</p>
+                <div class="success-details" id="success-details"></div>
+                <button type="button" class="btn btn-ghost" id="new-booking">Отправить ещё одну заявку</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Татьяна Лихтарева</p>
+        <p class="footer-role">Психолог · Кризисный психолог · Арт-терапевт</p>
+        <p class="footer-note">Бережная психологическая помощь онлайн</p>
+      </div>
+
+      <div class="footer-links">
+        <p class="footer-label">Контакты</p>
+        <a class="footer-link" href="https://t.me/ltanya69" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.8 4.6 18.9 19c-.2 1-.8 1.2-1.7.8l-4.7-3.5-2.3 2.2c-.2.2-.5.5-1 .5l.4-5 9.2-8.3c.4-.4-.1-.6-.6-.2l-11.4 7.2-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6l19.1-7.4c.9-.3 1.7.2 1.4 1.6Z"/></svg>
+          <span>Telegram: @ltanya69</span>
+        </a>
+        <a class="footer-link" href="https://vk.ru/club228311532" target="_blank" rel="noopener noreferrer" id="link-vk" aria-label="ВКонтакте — сообщество психолога Татьяны Лихтаревой">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.15 17.2c-5.36 0-8.42-3.68-8.55-9.8h2.69c.09 4.5 2.07 6.4 3.64 6.8V7.4h2.53v3.88c1.55-.17 3.18-1.94 3.73-3.88h2.53a7.66 7.66 0 0 1-3.56 4.97 7.9 7.9 0 0 1 4.16 4.83h-2.78c-.6-1.87-2.1-3.32-4.08-3.52v3.52h-.31Z"/></svg>
+          <span>ВКонтакте</span>
+        </a>
+        <a class="footer-link" href="https://www.b17.ru/likhtareva69/" target="_blank" rel="noopener noreferrer" id="link-b17" aria-label="Профиль на B17.ru — Татьяна Лихтарева">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 15.5V8.5h3.2c1.8 0 2.8.9 2.8 2.1 0 .9-.5 1.6-1.3 1.9.9.2 1.7 1 1.7 2.1 0 1.5-1.1 2.4-3 2.4H8.5Zm1.7-4.1h1.4c.8 0 1.2-.4 1.2-1s-.4-1-1.2-1h-1.4v2Zm0 2.9h1.5c.9 0 1.4-.4 1.4-1.1 0-.7-.5-1.1-1.4-1.1h-1.5v2.2Z" fill="currentColor"/></svg>
+          <span>B17.ru</span>
+        </a>
+      </div>
+
+      <div class="footer-nav">
+        <p class="footer-label">Навигация</p>
+        <a class="footer-link" href="#about">Обо мне</a>
+        <a class="footer-link" href="#topics">С чем работаю</a>
+        <a class="footer-link" href="#format">Как проходит</a>
+        <a class="footer-link" href="#booking">Записаться</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="footer-year"></span> Татьяна Лихтарева. Психологическая помощь.</p>
+      <p class="footer-disclaimer">Сайт не является публичной офертой и не заменяет медицинскую помощь.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M12 19V5m0 0-5 5m5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
